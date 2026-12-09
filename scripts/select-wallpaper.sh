@@ -25,11 +25,14 @@ WALL="$DIR/$SELECTED"
 echo "$WALL" >"$CACHE"
 
 if [[ "${WALL,,}" == *.gif ]]; then
-  awww img "$WALL" --transition-type none &
+  awww img "$WALL" \
+    --outputs DP-2,HDMI-A-1 \
+    --transition-type none &
 else
   awww img "$WALL" \
+    --outputs DP-2,HDMI-A-1 \
     --transition-type grow \
-    --transition-duration 0.5 \
+    --transition-duration 0.7 \
     --transition-fps 60 &
 fi
 
