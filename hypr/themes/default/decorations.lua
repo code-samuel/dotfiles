@@ -6,9 +6,6 @@ end
 
 hl.config({
 
-	animations = {
-		enabled = true,
-	},
 	general = {
 		gaps_in = 5,
 		gaps_out = 10,
@@ -36,14 +33,12 @@ hl.config({
 		fullscreen_opacity = 1,
 
 		shadow = {
-			enabled = true,
 			range = 5,
 			render_power = 2,
 			color = with_alpha(colors.shadow, "ee"),
 		},
 
 		blur = {
-			enabled = true,
 			size = 3,
 			passes = 1,
 			new_optimizations = on,
