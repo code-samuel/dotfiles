@@ -1,3 +1,8 @@
+gitignore
+# ==================================================
+# PERSONAL APPLICATION DATA
+# ==================================================
+
 ghidra/
 r2modman/
 r2modmanPlus-local/
@@ -7,50 +12,67 @@ VeraCrypt/
 keepassxc/
 calibre/
 dconf/
-baloofileinformationrc/
-enviroment.d/
-kiorc/
 mozilla/
 Electron/
 discord/
-mpv/
-procps/
-systemd/
-session/
 GIMP/
 LM Studio/
 LM-Studio/
+
+# Application-specific files
 QtProject.conf
 baloofileinformationrc
-btop/
-environment.d/
 filetypesrc
-pulse/
-htop/
-Assets/Anime_icons/
-Assets/Wallpapers/
+kiorc
 mimeapps.list
 pavucontrol.ini
 trashrc
-kiorc
-user-dirs.locale
 user-dirs.dirs
+user-dirs.locale
 dolphinrc
 
-### Colors that change every wallpaper update
+# System / application state
+environment.d/
+pulse/
+procps/
+systemd/
+session/
+btop/
+htop/
+
+# Other local application data
+mpv/
+
+# ==================================================
+# PERSONAL ASSETS
+# ==================================================
+
+Assets/Anime_icons/
+Assets/Wallpapers/
+
+# ==================================================
+# GENERATED WALLPAPER THEMES
+# ==================================================
+
 hypr/themes/current-theme.lua
 hypr/profiles/current-profile.lua
+hypr/colors.lua
+
+kitty/matugen-colors.conf
+
 matugen/themes/nvim-colors.json
+
 waybar/theme.css
 swaync/theme.css
 rofi/theme.rasi
+
 spicetify/Themes/Sleek/color.ini
-hypr/colors.lua
+
 Assets/current_anime.png
 
-# ==========================================
+# ==================================================
 # SECRETS / CREDENTIALS
-# ==========================================
+# ==================================================
 
 .env
 .env.*
@@ -72,31 +94,26 @@ Assets/current_anime.png
 **/access_token*
 **/refresh_token*
 
-# Private keys and certificates
+# Private keys
 *.pem
 *.key
 *.p12
 *.pfx
-*.crt
-*.cer
-*.der
 *.ppk
 
-# SSH
+# SSH private keys
 **/id_rsa
 **/id_ed25519
 **/id_ecdsa
 **/id_dsa
-**/known_hosts
-**/authorized_keys
 
 # GPG private material
 **/private-keys-v1.d/
 **/secring.gpg
 
-# ==========================================
+# ==================================================
 # PERSONAL / SENSITIVE DATA
-# ==========================================
+# ==================================================
 
 **/history
 **/history.*
@@ -112,11 +129,9 @@ Assets/current_anime.png
 **/Login Data
 **/logins.json
 **/key4.db
+**/known_hosts
 
-# ==========================================
-# BROWSER DATA
-# ==========================================
-
+# Browser profiles
 **/Default/Cookies
 **/Default/Login Data
 **/Default/Web Data
@@ -127,9 +142,25 @@ Assets/current_anime.png
 **/Profiles/*/logins.json
 **/Profiles/*/places.sqlite*
 
-# ==========================================
+# ==================================================
+# DATABASES / LOCAL STATE
+# ==================================================
+
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# KeePass databases
+*.kdb
+*.kdbx
+*.keyx
+
+# ==================================================
 # CACHE / TEMPORARY FILES
-# ==========================================
+# ==================================================
 
 **/cache/
 **/Cache/
@@ -149,43 +180,33 @@ Assets/current_anime.png
 *.swo
 *~
 
-# ==========================================
+# ==================================================
 # LOGS
-# ==========================================
+# ==================================================
 
 *.log
 **/logs/
 **/log/
 
-# ==========================================
-# DATABASES / LOCAL STATE
-# ==========================================
-
-*.sqlite
-*.sqlite3
-*.db
-*.db-journal
-*.sqlite-wal
-*.sqlite-shm
-
-**/SingletonLock
-**/SingletonCookie
-**/SingletonSocket
-
-# ==========================================
+# ==================================================
 # RUNTIME / SESSION DATA
-# ==========================================
+# ==================================================
 
 **/sessions/
 **/session/
 **/runtime/
 **/pids/
+
 *.pid
 *.sock
 
-# ==========================================
+**/SingletonLock
+**/SingletonCookie
+**/SingletonSocket
+
+# ==================================================
 # DEVELOPMENT
-# ==========================================
+# ==================================================
 
 node_modules/
 vendor/
@@ -197,9 +218,9 @@ dist/
 build/
 coverage/
 
-# ==========================================
+# ==================================================
 # OS / EDITORS
-# ==========================================
+# ==================================================
 
 .DS_Store
 Thumbs.db
@@ -210,13 +231,3 @@ Thumbs.db
 .vscode/
 *.code-workspace
 
-# ==========================================
-# BACKUPS / ARCHIVES
-# ==========================================
-
-*.tar
-*.tar.gz
-*.tgz
-*.zip
-*.7z
-*.rar
