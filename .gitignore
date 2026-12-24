@@ -237,9 +237,9 @@ hypr/themes/current-theme.lua
 kitty/current-theme.conf
 
 # Backups
-*.bak
 *.old
 *.orig
+*.bak.rasi
 
 # Logs
 *.log
