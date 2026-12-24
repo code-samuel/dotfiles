@@ -36,3 +36,187 @@ kiorc
 user-dirs.locale
 user-dirs.dirs
 dolphinrc
+
+### Colors that change every wallpaper update
+hypr/themes/current-theme.lua
+hypr/profiles/current-profile.lua
+matugen/themes/nvim-colors.json
+waybar/theme.css
+swaync/theme.css
+rofi/theme.rasi
+spicetify/Themes/Sleek/color.ini
+hypr/colors.lua
+Assets/current_anime.png
+
+# ==========================================
+# SECRETS / CREDENTIALS
+# ==========================================
+
+.env
+.env.*
+!.env.example
+!.env.template
+
+**/secrets/
+**/secret/
+**/credentials/
+**/credential/
+
+**/secrets.*
+**/credentials.*
+**/client_secret*.json
+**/*credentials*.json
+**/token.json
+**/tokens.json
+**/auth.json
+**/access_token*
+**/refresh_token*
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+*.ppk
+
+# SSH
+**/id_rsa
+**/id_ed25519
+**/id_ecdsa
+**/id_dsa
+**/known_hosts
+**/authorized_keys
+
+# GPG private material
+**/private-keys-v1.d/
+**/secring.gpg
+
+# ==========================================
+# PERSONAL / SENSITIVE DATA
+# ==========================================
+
+**/history
+**/history.*
+**/bash_history
+**/zsh_history
+**/fish_history
+
+**/recently-used.xbel
+**/recent-files*
+**/places.sqlite*
+**/cookies*
+**/Cookies
+**/Login Data
+**/logins.json
+**/key4.db
+
+# ==========================================
+# BROWSER DATA
+# ==========================================
+
+**/Default/Cookies
+**/Default/Login Data
+**/Default/Web Data
+**/Default/History
+
+**/Profiles/*/cookies.sqlite
+**/Profiles/*/key4.db
+**/Profiles/*/logins.json
+**/Profiles/*/places.sqlite*
+
+# ==========================================
+# CACHE / TEMPORARY FILES
+# ==========================================
+
+**/cache/
+**/Cache/
+**/caches/
+**/.cache/
+
+**/tmp/
+**/temp/
+**/Temp/
+
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.swp
+*.swo
+*~
+
+# ==========================================
+# LOGS
+# ==========================================
+
+*.log
+**/logs/
+**/log/
+
+# ==========================================
+# DATABASES / LOCAL STATE
+# ==========================================
+
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.sqlite-wal
+*.sqlite-shm
+
+**/SingletonLock
+**/SingletonCookie
+**/SingletonSocket
+
+# ==========================================
+# RUNTIME / SESSION DATA
+# ==========================================
+
+**/sessions/
+**/session/
+**/runtime/
+**/pids/
+*.pid
+*.sock
+
+# ==========================================
+# DEVELOPMENT
+# ==========================================
+
+node_modules/
+vendor/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dist/
+build/
+coverage/
+
+# ==========================================
+# OS / EDITORS
+# ==========================================
+
+.DS_Store
+Thumbs.db
+.directory
+.Trash-*
+
+.idea/
+.vscode/
+*.code-workspace
+
+# ==========================================
+# BACKUPS / ARCHIVES
+# ==========================================
+
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+*.rar
