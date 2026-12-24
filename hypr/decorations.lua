@@ -14,13 +14,16 @@ hl.config({
 		gaps_out = 10,
 
 		resize_on_border = true,
-		border_size = 1,
+		border_size = 3,
 
 		allow_tearing = false,
 		layout = "dwindle",
 
 		col = {
-			active_border = colors.primary,
+			active_border = {
+				colors = { colors.primary, colors.primary_container, colors.tertiary },
+				angle = 45,
+			},
 			inactive_border = with_alpha(colors.outline_variant, "aa"),
 		},
 	},
