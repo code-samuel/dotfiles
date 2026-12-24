@@ -1,13 +1,13 @@
-@define-color cc-bg #1a1110;
-@define-color cc-mantle #f1dedc;
-@define-color cc-crust #231918;
+@define-color cc-bg #131318;
+@define-color cc-mantle #e5e1e9;
+@define-color cc-crust #1c1b20;
 
-@define-color noti-bg #1a1110;
-@define-color noti-bg-alt #f1dedc;
+@define-color noti-bg #131318;
+@define-color noti-bg-alt #e5e1e9;
 
-@define-color text-main #561e18;
-@define-color text-sub #f1dedc;
+@define-color text-main #2e2960;
+@define-color text-sub #e5e1e9;
 
-@define-color accent #73342c;
-@define-color accent-alt #d8c2be;
-@define-color border-color #ffb4a9;
+@define-color accent #444078;
+@define-color accent-alt #c8c5d0;
+@define-color border-color #c5c0ff;
