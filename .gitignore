@@ -231,3 +231,15 @@ Thumbs.db
 .vscode/
 *.code-workspace
 
+# Generated dynamic configurations
+hypr/profiles/current-profile.lua
+hypr/themes/current-theme.lua
+kitty/current-theme.conf
+
+# Backups
+*.bak
+*.old
+*.orig
+
+# Logs
+*.log
