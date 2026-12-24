@@ -47,16 +47,21 @@ mpv/
 # PERSONAL ASSETS
 # ==================================================
 
-Assets/Anime_icons/
-Assets/Wallpapers/
+Assets/*
 
+!Assets/Anime_icons/
+Assets/Anime_icons/*
+!Assets/Anime_icons/wallhaven-jxg7x5.png
+
+!Assets/Wallpapers/
+Assets/Wallpapers/*
+!Assets/Wallpapers/japan_landscape.png
 # ==================================================
 # GENERATED WALLPAPER THEMES
 # ==================================================
 
 hypr/themes/current-theme.lua
 hypr/profiles/current-profile.lua
-hypr/colors.lua
 
 kitty/matugen-colors.conf
 
@@ -68,7 +73,6 @@ rofi/theme.rasi
 
 spicetify/Themes/Sleek/color.ini
 
-Assets/current_anime.png
 
 # ==================================================
 # SECRETS / CREDENTIALS
